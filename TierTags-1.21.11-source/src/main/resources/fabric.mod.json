@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "tiertags",
+	"version": "${version}",
+	"name": "TierTags",
+	"description": "Shows a player's tier (HT1 to LT5) in front of their name. Tiers are handed out by the tier list owner and can't be changed by players.",
+	"authors": [
+		"itzkozy90"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.itzkozy.tiertags.TierTagsClient"
+		]
+	},
+	"mixins": [
+		"tiertags.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}

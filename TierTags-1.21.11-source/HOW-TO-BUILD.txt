@@ -1,0 +1,46 @@
+TierTags for Minecraft 1.21.11 (Fabric)  -  made by itzkozy90
+=================================================================
+
+WHAT IT DOES
+  Players who have this mod see "HT1 | Name" above everyone who has a tier.
+  Tiers: HT1 LT1 HT2 LT2 HT3 LT3 HT4 LT4 HT5 LT5.
+  The tiers are read from the file tiers.json in YOUR GitHub repo. Only you can
+  edit that file, so nobody else can give out or change tiers.
+  Players do NOT need Fabric API and do not have to set anything up.
+
+
+STEP 1 - GET YOUR .JAR (free, about 5 minutes, no installs)
+  1. Make a free account on github.com and create a NEW repository.
+     It must be PUBLIC (the mod has to be able to read tiers.json).
+  2. Upload everything from this zip into the repository
+     (Add file > Upload files). Make sure the folder ".github" goes up too.
+     If your computer hides it, use Add file > Create new file, type the name
+     .github/workflows/build.yml and paste the contents of that file.
+  3. Open the "Actions" tab. The "build" run starts by itself (about 3-5 min).
+  4. When it has a green check, open it and download "TierTags-jar" at the bottom.
+     Unzip it. The .jar inside is your mod.
+
+STEP 2 - INSTALL IT
+  Install Fabric Loader for 1.21.11, then put the .jar in your .minecraft/mods
+  folder. Send the same .jar to anyone who should see tiers.
+
+STEP 3 - GIVE PEOPLE TIERS
+  Open tiers.json in your repository, click the pencil icon, add a line like
+      "PlayerName": "HT1",
+  then click "Commit changes". No new jar is needed. Players see it within a
+  few minutes (GitHub keeps the file cached for up to 5 minutes, the mod checks
+  every 2 minutes). Delete a line to remove someone's tier.
+  Use the player's exact Minecraft name. Capital letters don't matter.
+
+
+BUILDING ON YOUR OWN PC INSTEAD (optional)
+  Install Java 21 or newer. In gradle.properties set tiersUrl to the raw link of
+  your tiers.json, then run:   ./gradlew build     (Windows: gradlew.bat build)
+  The jar appears in build/libs/.
+
+NOTES
+  - If the game crashes or no tiers show up, send me the log (latest.log) or the
+    red error from the GitHub build and I'll fix it.
+  - A tier shows for a player only on the screen of people who have the mod.
+  - Someone who edits their own copy of the mod can only change what THEY see,
+    never what other players see.
