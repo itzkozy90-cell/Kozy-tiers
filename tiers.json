@@ -1,6 +1,6 @@
 {
 	"_help": "One line per player: \"MinecraftName\": \"TIER\". Tiers: HT1 LT1 HT2 LT2 HT3 LT3 HT4 LT4 HT5 LT5. Names are not case sensitive. Keys starting with _ are ignored. Remove a line to remove a tier. Keep a comma after every line except the last.",
-	"kxqzy__": "HT1",
+	"kxqzy__": "LT1",
 	"beingfawleit": "LT2",
 	"D1_blaz": "LT3"
 }
